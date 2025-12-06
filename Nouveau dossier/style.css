@@ -1,0 +1,124 @@
+/* LE CORPS DE LA PAGE LE BODY */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    height: 200vh; 
+    box-sizing: border-box;
+}
+
+
+
+/* ON PERSONNALISE LE header */
+header {
+    background-color: #f3cc2e; 
+    padding: 20px;
+}
+
+
+
+/* ON PERSONNALISE LE nav */
+nav li {
+    background-color: #0885ce; 
+    border: 1px solid #1A5276;
+    margin: 10px;
+    padding: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+
+
+/* METTRE LES 2 TEXTES EN NOIR */
+nav li a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+}
+
+
+
+/* ON PERSONNALISE LE main */
+main {
+    padding: 20px; /* espacer la page */
+    
+}
+
+
+
+/* PERSONNALISER LA section1 de la page dans le main */
+.section1 {
+    background-color: #26d86d; 
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex; /* on met l'image et les textes côte à côté */
+    gap: 20px;
+}
+.section1 img {
+    max-width: 200px;
+    height: auto;
+}
+
+
+/* PERSONNALISER LA section2 de la page dans le main */
+.section2 {
+    background-color: #F9E79F; 
+    display: flex; 
+    gap: 20px;
+    align-items: center;
+    
+}
+.section2 img {
+    max-width: 150px;
+    height: auto;
+}
+
+
+
+/* MODIFIER/PERSONNALISER LE formulaire */
+.form-container {
+    background-color: #F1948A; 
+    padding: 20px;
+    border: 1px solid #CB4335;
+    flex-grow: 0.7;  /* deplacement vers la droite */
+}
+form label, form input, form button {
+    display: block;
+    margin-bottom: 10px;
+}
+form input {
+    width: 90%;
+    padding: 28px;
+    border: 1px solid #ccc;
+}
+form button {
+    background-color: #d30000; /*boutton valider*/
+    color: white;
+    padding: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+
+/* ON PERSONNALISE LE footer */
+footer {
+    background-color: #FAD7A0; /* Couleur pêche/rose clair */
+    padding: 20px;
+    text-align: center; /* Centrage horizontal du texte */
+    position: relative; /* Pour le centrage vertical (méthode de grille/flex plus moderne) */
+    display: flex; 
+    justify-content: center; 
+    align-items: center; /* Centrer vertical du contenu */
+    min-height: 100px; /* Hauteur minimale pour le footer */
+}
+footer p {
+    margin: 0;
+}
+
+/* CE CODE CACHE L'AFFICHAGE (succès ou erreur) */
+.hidden {
+    display: none;
+}
